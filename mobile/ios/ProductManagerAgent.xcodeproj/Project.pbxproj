@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ArchiveVersion</key>
+	<integer>1</integer>
+	<key>Classes</key>
+	<array/>
+	<key>ObjectVersion</key>
+	<integer>54</integer>
+	<key>RootObject</key>
+	<string>83F8112C2AAC7B2C003F64D3</string>
+</dict>
+</plist>
